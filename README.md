@@ -62,3 +62,4 @@ Save one equalizer preset for your own speakers on day one and name it clearly. 
 Jetaudio Plus Vx is a third party desktop audio player for Windows. Product names and trademarks belong to their respective owners. This page is an independent write up and is not affiliated with or endorsed by the original developer.
 
 <!-- m:4c57bf0a07 -->
+
